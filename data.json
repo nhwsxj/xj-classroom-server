@@ -1,0 +1,296 @@
+{
+  "version": "5.0.0",
+  "settings": {
+    "theme": "dark",
+    "accent": "violet-cyan",
+    "cards": [
+      {
+        "id": 1,
+        "key": "XJNB",
+        "note": "默认卡密"
+      }
+    ]
+  },
+  "students": [
+    {
+      "id": 2,
+      "name": "陈浩然",
+      "group": "A",
+      "online": true,
+      "banned": false,
+      "score": 60,
+      "joined": "08:00",
+      "lastSeen": 0
+    },
+    {
+      "id": 3,
+      "name": "刘梓轩",
+      "group": "B",
+      "online": false,
+      "banned": false,
+      "score": 67,
+      "joined": "09:11",
+      "lastSeen": 0
+    },
+    {
+      "id": 4,
+      "name": "杨雨泽",
+      "group": "C",
+      "online": false,
+      "banned": false,
+      "score": 74,
+      "joined": "10:22",
+      "lastSeen": 0
+    },
+    {
+      "id": 5,
+      "name": "黄博文",
+      "group": "A",
+      "online": true,
+      "banned": false,
+      "score": 81,
+      "joined": "08:33",
+      "lastSeen": 0
+    },
+    {
+      "id": 6,
+      "name": "周浩然",
+      "group": "B",
+      "online": false,
+      "banned": false,
+      "score": 88,
+      "joined": "09:44",
+      "lastSeen": 0
+    },
+    {
+      "id": 7,
+      "name": "吴梓轩",
+      "group": "C",
+      "online": false,
+      "banned": false,
+      "score": 95,
+      "joined": "10:55",
+      "lastSeen": 0
+    },
+    {
+      "id": 8,
+      "name": "徐雨泽",
+      "group": "A",
+      "online": true,
+      "banned": false,
+      "score": 62,
+      "joined": "08:06",
+      "lastSeen": 0
+    },
+    {
+      "id": 9,
+      "name": "孙博文",
+      "group": "B",
+      "online": false,
+      "banned": false,
+      "score": 69,
+      "joined": "09:17",
+      "lastSeen": 0
+    },
+    {
+      "id": 10,
+      "name": "胡浩然",
+      "group": "C",
+      "online": false,
+      "banned": false,
+      "score": 76,
+      "joined": "10:28",
+      "lastSeen": 0
+    },
+    {
+      "id": 11,
+      "name": "朱梓轩",
+      "group": "A",
+      "online": true,
+      "banned": false,
+      "score": 83,
+      "joined": "08:39",
+      "lastSeen": 0
+    },
+    {
+      "id": 12,
+      "name": "何雨泽",
+      "group": "B",
+      "online": false,
+      "banned": false,
+      "score": 90,
+      "joined": "09:50",
+      "lastSeen": 0
+    },
+    {
+      "id": 13,
+      "name": "郭博文",
+      "group": "C",
+      "online": false,
+      "banned": false,
+      "score": 97,
+      "joined": "10:01",
+      "lastSeen": 0
+    },
+    {
+      "id": 15,
+      "name": "王小明",
+      "group": "A",
+      "online": false,
+      "banned": false,
+      "score": 60,
+      "joined": "19:56",
+      "lastSeen": 1795780577114
+    }
+  ],
+  "groups": [
+    "A",
+    "B",
+    "C"
+  ],
+  "alarms": [],
+  "alarmPool": [
+    {
+      "id": 1,
+      "text": "搜索游戏加速器",
+      "level": "mid"
+    },
+    {
+      "id": 2,
+      "text": "尝试访问短视频网站",
+      "level": "low"
+    },
+    {
+      "id": 3,
+      "text": "复制网课答案",
+      "level": "low"
+    },
+    {
+      "id": 4,
+      "text": "下载未知来源文件",
+      "level": "mid"
+    },
+    {
+      "id": 5,
+      "text": "打开聊天软件",
+      "level": "low"
+    },
+    {
+      "id": 6,
+      "text": "搜索如何绕过管控",
+      "level": "high"
+    },
+    {
+      "id": 7,
+      "text": "尝试关闭管控进程",
+      "level": "high"
+    },
+    {
+      "id": 8,
+      "text": "长时间切屏",
+      "level": "mid"
+    },
+    {
+      "id": 9,
+      "text": "打开浏览器多标签",
+      "level": "low"
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "key": "browser",
+      "label": "🌐 浏览器",
+      "on": false
+    },
+    {
+      "id": 2,
+      "key": "game",
+      "label": "🎮 游戏",
+      "on": false
+    },
+    {
+      "id": 3,
+      "key": "video",
+      "label": "📺 短视频",
+      "on": false
+    },
+    {
+      "id": 4,
+      "key": "chat",
+      "label": "💬 聊天软件",
+      "on": false
+    }
+  ],
+  "templates": [
+    {
+      "id": 1,
+      "title": "上课提醒",
+      "content": "同学们，马上上课了，请准备好课本和笔记本。"
+    },
+    {
+      "id": 2,
+      "title": "作业提醒",
+      "content": "今日作业已下发，请在今晚 22:00 前提交。"
+    },
+    {
+      "id": 3,
+      "title": "考试通知",
+      "content": "明天上午 9:00 进行随堂测试，请提前复习。"
+    }
+  ],
+  "notices": [],
+  "files": [],
+  "logs": [
+    {
+      "t": "19:56:17",
+      "msg": "王小明 进入课堂"
+    },
+    {
+      "t": "19:55:49",
+      "msg": "开启网课"
+    },
+    {
+      "t": "19:55:40",
+      "msg": "教师登录成功"
+    }
+  ],
+  "feed": [
+    {
+      "title": "学生加入：王小明",
+      "icon": "👤",
+      "type": "ok",
+      "t": "19:56:17"
+    },
+    {
+      "title": "网课已开启",
+      "icon": "🎓",
+      "type": "ok",
+      "t": "19:55:49"
+    },
+    {
+      "title": "教师登录成功",
+      "icon": "🛡️",
+      "type": "ok",
+      "t": "19:55:40"
+    }
+  ],
+  "class": {
+    "on": true,
+    "startAt": 1795780549708,
+    "code": "915147"
+  },
+  "sign": {
+    "id": null,
+    "status": "idle",
+    "startAt": null,
+    "total": 0,
+    "studentIds": [],
+    "checkedIn": []
+  },
+  "roll": {
+    "studentId": null,
+    "at": null
+  },
+  "seq": 16
+}
